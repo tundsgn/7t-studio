@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://7tstudio.netlify.app/sitemap-index.xml
