@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://7tstudio.netlify.app/sitemap-index.xml
+Sitemap: https://tundsgn.github.io/7t-studio/sitemap.xml
